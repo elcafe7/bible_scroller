@@ -15,11 +15,11 @@
     "stage-web": "npm run build && node scripts/stage-web.mjs"
   },
   "devDependencies": {
-    "fast-check": "4.10.3",
+    "fast-check": "4.11.0",
     "happy-dom": "^21.0.4",
-    "typescript": "^5.9.3",
-    "vite": "^8.3.6",
-    "vitest": "^5.1.0"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22.13"
